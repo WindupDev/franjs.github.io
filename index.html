@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page del proyecto final Mi Negocio">
+    <title>Mi Negocio - Proyecto Final</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    <script defer src="main.js"></script>
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="logo">MiLogo</div>
+        
+        <button class="btn-menu" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+        
+        <nav class="menu-principal">
+            <a href="#hero">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="hero" class="hero">
+            <h1>Bienvenidos a Mi Negocio</h1>
+            <p>Soluciones creativas para tus proyectos.</p>
+            <a href="#contacto" class="boton">Contacta Ahora</a>
+        </section>
+
+        <section id="servicios">
+            <h2>Nuestros Servicios</h2>
+            
+            <div class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <img src="assets/img/equipo.jpg" alt="Ilustración del servicio 1">
+                    <h3>Diseño Web</h3>
+                    <p>Creamos sitios web modernos y adaptables.</p>
+                </article>
+                <article class="tarjeta">
+                    <img src="assets/img/equipo.jpg" alt="Ilustración del servicio 2">
+                    <h3>Marketing Digital</h3>
+                    <p>Posicionamos tu marca en internet.</p>
+                </article>
+                <article class="tarjeta">
+                    <img src="assets/img/equipo.jpg" alt="Ilustración del servicio 3">
+                    <h3>Consultoría</h3>
+                    <p>Te ayudamos a definir tu estrategia.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Rellena el formulario para enviarnos un mensaje.</p>
+            
+            <form action="#" method="post" class="formulario-contacto">
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre_usuario" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email_usuario" required>
+                </div>
+                <div>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje_usuario" rows="5" required></textarea>
+                </div>
+                <div>
+                    <button type="submit" class="boton">Enviar</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer-principal">
+        <p>
+            Contáctanos por email:
+            <a href="mailto:tuemail@ejemplo.com">tuemail@ejemplo.com</a>
+        </p>
+        <p>© 2025 Mi Proyecto. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

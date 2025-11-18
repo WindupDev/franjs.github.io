@@ -1,0 +1,249 @@
+/* --- Configuración Global (Bloque 5 y 6) --- */
+* {
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+}
+
+/* Importar Google Fonts (Bloque 5) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400&display=swap');
+
+/* --- Estilos Base (Mobile First) --- */
+body {
+    font-family: 'Roboto', sans-serif; 
+    color: #333;
+    line-height: 1.6; 
+    background-color: #f0f2f5; /* Color de fondo para los laterales */
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif; 
+    color: #111;
+    margin-bottom: 1rem; /* 16px */
+}
+
+h1 { font-size: 2.2rem; } 
+h2 { font-size: 2rem; } 
+p  { margin-bottom: 1rem; }
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+main section {
+    /* 40px arriba/abajo, 24px lados */
+    padding: 2.5rem 1.5rem; 
+}
+main section:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+
+/* --- Cabecera y Menú (Móvil) (Bloque 9) --- */
+.header-principal {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 0 1.5rem; /* 24px */
+    min-height: 60px;
+    border-bottom: 1px solid #eee;
+    background-color: #ffffff; 
+    
+    /* --- NUEVO: Encajado y espaciado --- */
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    margin-bottom: 1.5rem; /* 24px de espacio DEBAJO del header */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #004a99; 
+}
+
+.btn-menu {
+    display: block; 
+    font-size: 1.8rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-principal {
+    display: none; 
+    flex-direction: column;
+    gap: 1.5rem; /* 24px */
+    position: fixed; 
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 1.5rem; /* 24px */
+    border-bottom: 1px solid #eee;
+    box-sizing: border-box;
+}
+
+.menu-principal.abierto {
+    display: flex; 
+}
+
+.menu-principal a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+/* --- Estilos Hero (Bloque 5) --- */
+.hero {
+    background-color: #004a99; 
+    color: #ffffff;
+    text-align: center;
+    /* Ya no necesita padding propio, lo hereda de 'main section' */
+}
+.hero h1 { color: #ffffff; }
+.hero p { 
+    font-size: 1.1rem; 
+    max-width: 600px; /* Hacemos el texto un poco más estrecho */
+    margin-left: auto;
+    margin-right: auto;
+} 
+
+.boton {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ffc107; 
+    color: #111;
+    /* 12px arriba/abajo, 24px lados */
+    padding: 0.75rem 1.5rem; 
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    display: inline-block; 
+    margin-top: 1rem; /* 16px */
+}
+
+/* --- Contenedor Principal (MAIN) --- */
+main {
+    background-color: #ffffff; 
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    /* --- NUEVO: Espaciado --- */
+    margin-bottom: 1.5rem; /* 24px de espacio DEBAJO del main */
+}
+
+/* --- Tarjetas de Servicios (Móvil) (Bloque 9) --- */
+.contenedor-tarjetas {
+    display: flex;
+    flex-direction: column; 
+    gap: 1.5rem; /* 24px */
+}
+
+.tarjeta {
+    border: 1px solid #ddd;
+    padding: 1.5rem; /* 24px */
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 8px; 
+}
+.tarjeta img {
+    border-radius: 4px;
+    margin-bottom: 1rem; /* 16px */
+}
+
+/* --- Formulario (Bloque 4) --- */
+.formulario-contacto {
+    max-width: 700px; /* Hacemos el formulario más legible */
+    margin: 0 auto;
+}
+.formulario-contacto div {
+    margin-bottom: 1rem; /* 16px */
+}
+.formulario-contacto label {
+    display: block; 
+    margin-bottom: 0.5rem; /* 8px */
+    font-weight: 700; 
+}
+.formulario-contacto input[type="text"],
+.formulario-contacto input[type="email"],
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 0.75rem; /* 12px */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+}
+
+/* --- Footer (Bloque 5) --- */
+.footer-principal {
+    text-align: center;
+    padding: 2.5rem 1.5rem; /* 40px arriba/abajo */
+    background-color: #333;
+    color: #f4f4f4;
+    
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+.footer-principal a {
+    color: #ffc107;
+}
+
+
+/* ============================================
+Media Query para Tablet y Desktop (Bloque 9)
+============================================
+*/
+@media (min-width: 768px) {
+
+    main section {
+        /* 64px arriba/abajo, 40px lados */
+        padding: 4rem 2.5rem; 
+    }
+
+    /* --- Navegación Desktop --- */
+    .btn-menu {
+        display: none; 
+    }
+
+    .menu-principal {
+        display: flex; 
+        flex-direction: row; 
+        position: static;
+        width: auto;
+        background: transparent;
+        border-bottom: none;
+        padding: 0;
+        gap: 2rem; /* 32px */
+    }
+    
+    /* --- Hero Desktop --- */
+    .hero h1 {
+        font-size: 3rem; 
+    }
+
+    /* --- Tarjetas Desktop (Bloque 6 y 9) --- */
+    .contenedor-tarjetas {
+        flex-direction: row; 
+        flex-wrap: wrap; 
+        justify-content: center;
+    }
+    .tarjeta {
+        width: calc(33.333% - 1rem); /* 3 columnas con gap 1.5rem */
+        min-width: 280px;
+    }
+    /* Corregimos el cálculo del gap (1.5rem / 3 * 2) */
+    @supports (width: calc(33.333% - 1rem)) {
+        .tarjeta {
+            width: calc(33.333% - (1.5rem * 2 / 3));
+        }
+    }
+}
